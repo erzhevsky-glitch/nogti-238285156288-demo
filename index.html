@@ -26,7 +26,20 @@
 .s-widget p{margin-bottom:18px}
 </style>
 <link rel="stylesheet" href="style-prod.css">
-</head>
+<style>
+.visit-options { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: clamp(18px,3vw,38px); }
+.visit-options article { padding-top: 17px; border-top: 1px solid var(--hair); }
+.visit-options h3 { font-size: clamp(1.2rem,2.5vw,1.65rem); }
+.visit-options p, .visit-steps span { color: var(--c-ink-soft); line-height: 1.55; }
+.visit-links { display: flex; flex-wrap: wrap; align-items: center; gap: 15px 25px; margin-top: 22px; }
+.visit-links a:not(.s-btn) { color: var(--c-accent-deep); text-underline-offset: .2em; }
+.visit-gallery.s-photos { margin: 0; padding: 0; width: 100%; }
+.visit-steps { padding-inline-start: 1.55rem; margin: 0; max-width: 64ch; }
+.visit-steps li { padding: .75rem 0 .75rem .4rem; border-bottom: 1px solid var(--hair); }
+.visit-steps li::marker { font-weight: 700; color: var(--c-accent-deep); }
+.visit-steps strong, .visit-steps span { display: block; }
+@media (max-width: 680px) { .visit-options { grid-template-columns: 1fr; } }
+</style><style>#nail-extras[hidden]{display:none}.s-widget .s-chip--row b,.s-widget .s-check b{text-align:right}.s-widget .s-chip--row small,.s-widget .s-check small{display:block;font-size:.7rem;font-weight:500}.s-widget .s-note a{text-decoration:underline}</style><style>.visit-gallery--single{grid-template-columns:minmax(0,540px);justify-content:start}.visit-gallery--single img{max-height:380px;object-fit:cover}</style></head>
 <body class="s-prod" id="top" data-wa="" data-tg="+79171047166" data-max="">
 <header class="s-bar" data-s-bar>
   <a class="s-bar__brand" href="#top"><i aria-hidden="true"></i>Neon</a>
@@ -45,47 +58,18 @@
       <p class="s-rating"><b>5,0</b> на Яндекс.Картах · 134 отзыва</p>
       <figure class="s-hero__photo"><img class="" src="assets/studio.jpg" alt="Фото из карточки Neon" loading="lazy" decoding="async"></figure>
     </div>
-    <div class="s-hero__widget" id="widget"><div class="s-widget"><h2 class="s-widget__title">Запись в студию</h2><p>Выберите услугу и согласуйте удобное время.</p><div class="s-send"><a class="s-btn s-btn--wide" href="https://t.me/+79171047166">Открыть Telegram</a></div></div></div>
+    <div class="s-hero__widget" id="widget"><form class="s-widget" data-s-calc data-base="0" data-per="{}" data-message="{выбор} · {итого}" onsubmit="return false"><h2 class="s-widget__title">Рассчитайте стоимость визита</h2><fieldset><legend>Услуга</legend><div class="s-chips s-chips--col"><label class="s-chip s-chip--row"><input type="radio" name="service" value="0" checked data-label="Маникюр с гель-лаком · мастер" data-price="1790" data-extras="yes" data-example="no"><span>Маникюр с гель-лаком · мастер</span><b>1 790 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="service" value="1" data-label="Маникюр с гель-лаком · старший мастер" data-price="2090" data-extras="yes" data-example="no"><span>Маникюр с гель-лаком · старший мастер</span><b>2 090 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="service" value="2" data-label="Маникюр с гель-лаком · топ-мастер" data-price="2290" data-extras="yes" data-example="no"><span>Маникюр с гель-лаком · топ-мастер</span><b>2 290 ₽</b></label><label class="s-chip s-chip--row"><input type="radio" name="service" value="3" data-label="Педикюр без покрытия · пальчики, старший мастер" data-price="1690" data-extras="no" data-example="no"><span>Педикюр без покрытия · пальчики, старший мастер</span><b>1 690 ₽</b></label></div></fieldset><fieldset id="nail-extras"><legend>Дополнения к маникюру</legend><label class="s-check"><input type="checkbox" name="extra0" data-price="50" data-label="Лёгкий дизайн от руки"><span>Лёгкий дизайн от руки</span><b>+50 ₽</b></label></fieldset><p class="s-total"><span id="nail-total-label">Ориентир</span><b data-s-total>–</b></p><p class="s-note">Цены сверены с карточкой студии. Состав услуги и стоимость выбранного дизайна уточните при записи. <a href="https://yandex.com/maps/org/238285156288/prices/" target="_blank" rel="noopener">Прайс на Яндекс Картах</a>.</p><div class="s-send"><a class="s-btn s-btn--wide" href="https://t.me/+79171047166">Написать в Telegram</a></div></form></div>
     <figure class="s-hero__bg" aria-hidden="true"><img class="" src="assets/studio.jpg" alt="Фото из карточки Neon" decoding="async" fetchpriority="high"></figure>
   </section>
 
   
 
-  <section class="s-section s-reveal" id="prices">
-    <header class="s-section__head"><h2>Услуги</h2></header>
-    <div class="s-board"><div class="s-board__group">
-      
-      <ul class="s-board__list">
-        <li class="s-board__row"><span class="s-board__name">Классический женский маникюр с покрытием</span></li>
-        <li class="s-board__row"><span class="s-board__name">Педикюр</span></li>
-      </ul>
-    </div></div>
-    
-  </section>
-
-  <section class="s-section s-reveal">
-    <header class="s-section__head"><h2>Как записаться</h2></header>
-    <ol class="s-steps">
-      <li class="s-steps__item"><span class="s-steps__n">01</span><h3>Выберите услугу</h3></li>
-      <li class="s-steps__item"><span class="s-steps__n">02</span><h3>Напишите в Telegram</h3></li>
-      <li class="s-steps__item"><span class="s-steps__n">03</span><h3>Уточните удобное время</h3></li>
-    </ol>
-  </section>
-
-  
-
-  <section class="s-section s-reveal">
-    <header class="s-section__head"><h2>Перед визитом</h2></header>
-    <ul class="s-promises">
-      <li><h3>Проверьте адрес</h3><p>Самара, Московское шоссе, 57</p></li>
-      <li><h3>Уточните стоимость</h3><p>Свяжитесь со студией в Telegram.</p></li>
-    </ul>
-  </section>
-
-  
-
-  
-
+  <section class="s-section s-reveal" id="choose"><header class="s-section__head"><h2>Какую услугу выбрать</h2></header><div class="visit-options"><article><h3>Маникюр с покрытием</h3><p>В прайсе указаны три уровня мастеров. Стоимость можно сравнить в калькуляторе.</p></article><article><h3>Педикюр</h3><p>В калькуляторе есть обработка пальчиков без покрытия у старшего мастера. Другие варианты уточните при записи.</p></article></div><div class="visit-links"><a href="#prices">Посмотреть цены</a><a href="#widget">Рассчитать визит</a></div></section>
+<section class="s-section s-reveal" id="prices"><header class="s-section__head"><h2>Услуги и цены</h2></header><div class="s-board"><ul class="s-board__list"><li class="s-board__row"><span class="s-board__name">Маникюр с гель-лаком · мастер</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 790 ₽</span></li><li class="s-board__row"><span class="s-board__name">Маникюр с гель-лаком · старший мастер</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 090 ₽</span></li><li class="s-board__row"><span class="s-board__name">Маникюр с гель-лаком · топ-мастер</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">2 290 ₽</span></li><li class="s-board__row"><span class="s-board__name">Педикюр без покрытия · пальчики, старший мастер</span><span class="s-board__dots" aria-hidden="true"></span><span class="s-board__price">1 690 ₽</span></li></ul></div><p class="s-note">Цены сверены с карточкой студии. Состав услуги и стоимость выбранного дизайна уточните при записи.</p></section>
+<section class="s-section s-reveal" id="portfolio"><header class="s-section__head"><h2>Фото студии</h2></header><div class="s-photos visit-gallery visit-gallery--single"><figure><img src="assets/studio.jpg" alt="Фото из карточки Neon" loading="lazy" decoding="async"><figcaption>Фото из карточки Neon</figcaption></figure></div></section>
+<section class="s-section s-reveal" id="reviews"><header class="s-section__head s-section__head--reviews"><h2>Что говорят клиенты</h2><p class="s-reviews__rating"><a class="s-reviews__all" href="https://yandex.com/maps/org/238285156288/" target="_blank" rel="noopener">Карточка на Яндекс Картах</a></p></header><ul class="s-reviews"><li><blockquote>«Я долго выбирала к кому пойти на маникюр и перебрала много разных салонов.»</blockquote><p class="s-reviews__who">Мария Болтовская · 31 августа 2026 г.</p></li></ul></section>
+<section class="s-section s-reveal" id="booking-guide"><header class="s-section__head"><h2>Как записаться</h2></header><ol class="visit-steps"><li><strong>Выберите услугу</strong><span>Сравните варианты и проверьте ориентир в калькуляторе.</span></li><li><strong>Написать в Telegram</strong><span>Напишите, какую услугу хотите, и согласуйте удобное время.</span></li><li><strong>Проверьте адрес</strong><span>Московское шоссе, 57.</span></li></ol><div class="visit-links"><a class="s-btn s-btn--wide" href="https://t.me/+79171047166">Написать в Telegram</a><a href="#contacts">Как добраться</a></div></section>
+<section class="s-section s-reveal" id="faq"><header class="s-section__head"><h2>Вопросы перед визитом</h2></header><div class="s-faq"><details><summary>Как узнать итоговую стоимость?</summary><p>Цены сверены с карточкой студии. Состав услуги и стоимость выбранного дизайна уточните при записи.</p></details><details><summary>Можно ли показать мастеру пример дизайна?</summary><p>Сохраните фото понравившегося дизайна и покажите его мастеру, чтобы заранее обсудить детали.</p></details><details><summary>Нужно ли сообщать о старом покрытии?</summary><p>Укажите при записи, если нужно снятие, чтобы мастер мог учесть его при планировании визита.</p></details></div></section>
   <section class="s-section s-final s-reveal" id="contacts">
     <header class="s-section__head"><h2>Адрес и запись</h2></header>
     <div class="s-contacts">
@@ -93,16 +77,12 @@
         <div><dt>Адрес</dt><dd>Московское шоссе, 57, Самара</dd></div>
         <div><dt>Телефон</dt><dd><a href="tel:+79171047166">+79171047166</a></dd></div>
       </dl>
-      <div class="s-contacts__actions">
-        <a class="s-btn" href="#widget">Записаться</a>
-        
-        <a class="s-btn s-btn--ghost" href="https://t.me/+79171047166">Telegram</a>
-      </div>
+      <div class="s-contacts__actions"><a class="s-btn" href="https://t.me/+79171047166">Написать в Telegram</a><a class="s-btn s-btn--ghost" href="https://yandex.com/maps/org/238285156288/" target="_blank" rel="noopener">Открыть карту</a></div>
     </div>
   </section>
 </main>
 <footer class="s-foot"><p>Neon · Самара</p><p>Ногтевая студия</p></footer>
 <nav class="s-dock" aria-label="Быстрая связь"><a class="s-btn" href="#widget">Записаться</a><a class="s-btn s-btn--ghost" href="tel:+79171047166">Позвонить</a></nav>
-<script src="style.js" defer></script>
+<script>const visitForm=document.querySelector("[data-s-calc]");const visitExtras=visitForm.querySelector("#nail-extras");function syncVisitOptions(){const service=visitForm.querySelector("[name=service]:checked");visitExtras.hidden=service.dataset.extras!=="yes";if(visitExtras.hidden){visitExtras.querySelectorAll("input").forEach(input=>{input.checked=false;input.disabled=true;});}else{visitExtras.querySelectorAll("input").forEach(input=>{input.disabled=false;});}document.querySelector("#nail-total-label").textContent=false?"Пример расчёта":"Ориентир по прайсу";}visitForm.addEventListener("input",syncVisitOptions,true);syncVisitOptions();</script><script src="style.js" defer></script>
 </body>
 </html>
